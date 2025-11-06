@@ -35,7 +35,7 @@ fun BestMoviesRatingApp() {
     var currentScreen by remember { mutableStateOf("splash") }
 
 
-// Dynamic movie lists
+// Dynamic movie lists for the example a user is going to see once the review the results
     val movieTitles = remember { mutableStateListOf("The Godfather", "The Dark Knight", "Pulp Fiction") }
     val directors = remember { mutableStateListOf("Francis Ford Coppola", "Christopher Nolan", "Quentin Tarantino") }
     val ratings = remember { mutableStateListOf(5, 5, 4) }
